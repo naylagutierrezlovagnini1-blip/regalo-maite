@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#680D0A">
+  <title>Para Maite ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Caveat:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Pinyon+Script&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Controles globales -->
+  <button class="volver" id="btnVolver" type="button">← Menú</button>
+
+  <button class="sonido" id="btnSonido" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/>
+      <path class="sonido__onda" d="M15.5 9a4 4 0 0 1 0 6"/>
+      <path class="sonido__onda" d="M18.5 6.5a8 8 0 0 1 0 11"/>
+      <path class="sonido__cruz" d="M16 9l5 6M21 9l-5 6"/>
+    </svg>
+    <span id="textoSonido">Sonido apagado</span>
+  </button>
+
+  <main>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="pantalla pantalla--inicio is-active" id="portada" aria-label="Portada">
+      <div class="destellos" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+      <div class="cuerpo">
+        <div class="portada__flota">
+          <button class="postal" id="btnPostal" type="button" aria-label="Abrir la postal y entrar al menú">
+            <img class="postal__img" src="assets/postal-base.jpg" alt="">
+            <span class="postal__texto">Generalmente<br>cada año se acaba<br>con un suspiro</span>
+          </button>
+        </div>
+        <p class="portada__pista">Tocá la postal</p>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section class="pantalla pantalla--menu" id="menu" aria-labelledby="tituloMenu">
+      <div class="cuerpo">
+        <header class="menu__cabecera">
+          <h1 class="menu__titulo" id="tituloMenu">Elegí una carpeta</h1>
+          <p class="menu__subtitulo">Cada una guarda algo distinto. Tocá para abrirla.</p>
+        </header>
+
+        <nav class="carpetas" aria-label="Secciones">
+
+          <button class="carpeta carpeta--carta" type="button" data-destino="carta">
+            <span class="carpeta__pestana" aria-hidden="true"></span>
+            <span class="carpeta__cuerpo">
+              <svg class="carpeta__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="7" y="12" width="34" height="24" rx="2"/>
+                <path d="M7 14l17 12 17-12"/>
+              </svg>
+              <span class="carpeta__nombre">Carta</span>
+              <span class="carpeta__frase">para leer despacio</span>
+              <span class="carpeta__corazon" aria-hidden="true">♥</span>
+            </span>
+          </button>
+
+          <button class="carpeta carpeta--frases" type="button" data-destino="frases">
+            <span class="carpeta__pestana" aria-hidden="true"></span>
+            <span class="carpeta__cuerpo">
+              <svg class="carpeta__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <text x="24" y="40" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="44" fill="currentColor" stroke="none">“</text>
+              </svg>
+              <span class="carpeta__nombre">Frases</span>
+              <span class="carpeta__frase">palabras prestadas</span>
+              <span class="carpeta__corazon" aria-hidden="true">♥</span>
+            </span>
+          </button>
+
+          <button class="carpeta carpeta--musica" type="button" data-destino="musica">
+            <span class="carpeta__pestana" aria-hidden="true"></span>
+            <span class="carpeta__cuerpo">
+              <svg class="carpeta__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="16"/>
+                <circle cx="24" cy="24" r="5"/>
+              </svg>
+              <span class="carpeta__nombre">Música</span>
+              <span class="carpeta__frase">tres canciones</span>
+              <span class="carpeta__corazon" aria-hidden="true">♥</span>
+            </span>
+          </button>
+
+          <button class="carpeta carpeta--sorpresa" type="button" data-destino="sorpresa">
+            <span class="carpeta__pestana" aria-hidden="true"></span>
+            <span class="carpeta__cuerpo">
+              <svg class="carpeta__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="8" y="13" width="32" height="8" rx="1.5"/>
+                <path d="M10 21v16h28V21M24 13v24"/>
+              </svg>
+              <span class="carpeta__nombre">Sorpresa</span>
+              <span class="carpeta__frase">kit de emergencia</span>
+              <span class="carpeta__corazon" aria-hidden="true">♥</span>
+            </span>
+          </button>
+
+        </nav>
+
+        <p class="menu__pie">Abriste las cuatro. Volvé cuando quieras ♡</p>
+      </div>
+    </section>
+
+    <!-- ============ CARTA ============ -->
+    <section class="pantalla pantalla--carta" id="carta" aria-labelledby="tituloCarta">
+      <div class="cuerpo carta__cuerpo">
+        <article class="carta__texto">
+          <h2 class="carta__titulo" id="tituloCarta">Maite:</h2>
+          <p>No sé cuántas vueltas más nos tendrá preparada la vida, pero espero que muchas de ellas nos encuentren juntas.</p>
+          <p>Admiro esa manera tan tuya de sentirlo todo, de expresarte sin miedo y de ponerle intensidad a cada cosa. Sos una persona que difícilmente pasa desapercibida.</p>
+          <p>Gracias por seguir estando, incluso después de todos nuestros desencuentros. Me alegra muchísimo que, entre tantas idas y vueltas, sigamos encontrándonos.</p>
+          <p>Te quiero muchísimo, esquizo. Y ojalá nos queden un montón de historias por vivir. ♡</p>
+        </article>
+
+        <figure class="polaroid">
+          <img class="polaroid__foto" src="assets/foto-maite.jpg" alt="Maite y yo, abrazadas, en un evento de noche">
+          <img class="polaroid__gato" src="assets/gato-flores.png" alt="" aria-hidden="true">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FRASES ============ -->
+    <section class="pantalla pantalla--frases" id="frases" aria-label="Frases">
+      <img class="flor flor--izq" src="assets/flores-izquierda.png" alt="" aria-hidden="true">
+      <img class="flor flor--der" src="assets/flores-derecha.png" alt="" aria-hidden="true">
+
+      <div class="cuerpo">
+        <div class="frases">
+          <blockquote class="frase frase--1">
+            <p>«Ser un buen recuerdo en la vida de alguien es una forma de quedarse para siempre».</p>
+            <footer>— Joaquín Sabina</footer>
+          </blockquote>
+
+          <blockquote class="frase frase--2">
+            <p>«Jamás encontrarás dos veces a la misma persona, ni siquiera en la misma persona».</p>
+            <footer>— El principito</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÚSICA ============ -->
+    <section class="pantalla pantalla--musica" id="musica" aria-labelledby="tituloMusica">
+      <div class="cuerpo musica__cuerpo">
+        <div class="disco" aria-hidden="true">
+          <img src="assets/vinilo.png" alt="">
+          <svg class="brazo" viewBox="0 0 120 200" aria-hidden="true" focusable="false">
+            <circle class="brazo__base" cx="100" cy="22" r="13"/>
+            <circle class="brazo__centro" cx="100" cy="22" r="4.5"/>
+            <path class="brazo__barra" d="M100 22 L96 70 Q92 96 68 116"/>
+            <rect class="brazo__cabeza" x="54" y="108" width="24" height="13" rx="3" transform="rotate(-38 66 114)"/>
+          </svg>
+        </div>
+
+        <div class="playlist">
+          <h2 class="playlist__titulo" id="tituloMusica">PLAYLIST!</h2>
+
+          <ul class="pistas">
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-aurora.jpg" alt="Portada de AURORA">
+                <div>
+                  <h3 class="pista__titulo">AURORA</h3>
+                  <p class="pista__artista">humbe</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/0NHsOitbhh1DJy1b6otZHf"
+                title="AURORA, de humbe, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-cherry-blossom.jpg" alt="Portada de Blue Banisters, de Lana Del Rey">
+                <div>
+                  <h3 class="pista__titulo">Cherry Blossom</h3>
+                  <p class="pista__artista">Lana del Rey</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/6bGevdEVEoEbLK72WFfIYR"
+                title="Cherry Blossom, de Lana del Rey, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-beautiful.jpg" alt="Portada de Beautiful, de Gustavo Cerati">
+                <div>
+                  <h3 class="pista__titulo">Beautiful</h3>
+                  <p class="pista__artista">Gustavo Cerati</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/1R3mCl9ya7FanRNWTeiQUE"
+                title="Beautiful, de Gustavo Cerati, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SORPRESA ============ -->
+    <section class="pantalla pantalla--sorpresa" id="sorpresa" aria-labelledby="tituloSorpresa">
+      <div class="cuerpo sorpresa__cuerpo">
+        <header class="sorpresa__cabecera">
+          <p class="sorpresa__etiqueta">Kit de emergencia</p>
+          <h2 class="sorpresa__titulo" id="tituloSorpresa">Para dos intensas</h2>
+          <p class="sorpresa__contador" aria-live="polite">Sobres abiertos: <span id="contador">0</span> de 3</p>
+        </header>
+
+        <div class="caja">
+          <div class="sobres">
+
+            <article class="sobre">
+              <button class="sobre__boton" type="button" aria-expanded="false" aria-controls="mensaje-1">
+                <span class="sobre__solapa" aria-hidden="true"></span>
+                <span class="sobre__numero">1</span>
+                <span class="sobre__titulo">Si volvemos a pelearnos</span>
+                <span class="sobre__pista">Tocá para abrir</span>
+              </button>
+              <div class="sobre__mensaje" id="mensaje-1">
+                <div class="sobre__hoja">
+                  <p>Respiremos un poquito. Ya sabemos que somos bastante intensas las dos. Pero no dejemos que un enojo nos haga olvidar todas las cosas lindas que compartimos.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="sobre">
+              <button class="sobre__boton" type="button" aria-expanded="false" aria-controls="mensaje-2">
+                <span class="sobre__solapa" aria-hidden="true"></span>
+                <span class="sobre__numero">2</span>
+                <span class="sobre__titulo">Si me extrañás</span>
+                <span class="sobre__pista">Tocá para abrir</span>
+              </button>
+              <div class="sobre__mensaje" id="mensaje-2">
+                <div class="sobre__hoja">
+                  <p>Acordate de que ya nos encontramos después de varias vueltas. No hace falta que todo sea perfecto para volver a hablar.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="sobre">
+              <button class="sobre__boton" type="button" aria-expanded="false" aria-controls="mensaje-3">
+                <span class="sobre__solapa" aria-hidden="true"></span>
+                <span class="sobre__numero">3</span>
+                <span class="sobre__titulo">Si necesitás reírte</span>
+                <span class="sobre__pista">Tocá para abrir</span>
+              </button>
+              <div class="sobre__mensaje" id="mensaje-3">
+                <div class="sobre__hoja">
+                  <p>Recordá que somos capaces de pasar del drama a la risa en tiempo récord. Una habilidad bastante cuestionable, pero nuestra.</p>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="final" id="final" aria-live="polite">
+          <p>No prometo que no nos peleemos nunca más (tampoco sería realista), pero sí que valoro muchísimo que sigamos eligiéndonos. Gracias por ser parte de mi vida. Te quiero, incluso cuando me sacás de quicio. ♡</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Capa para la lluvia de corazones y flores -->
+  <div class="lluvia" id="lluvia" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
